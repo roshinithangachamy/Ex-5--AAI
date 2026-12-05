@@ -13,6 +13,7 @@ Step 4: Update the state estimate based on the measurement using kf.update().<BR
 Step 5: Store the estimated state in a list.<BR>
 Step 6: Plot the true and estimated positions.<BR>
 <H3>Program:</H3>
+
 ```
 
 #Kalman Filters
@@ -68,10 +69,12 @@ plt.show()
 ```
 
 <H3>Output:</H3>
+
 <img width="752" height="421" alt="715596985-e6caacca-526c-41c5-a47e-41ffe27c8f42" src="https://github.com/user-attachments/assets/e44ca3a5-e35d-4451-9893-6127d05db36b" />
 
 
 <H3>Results:</H3>
+
 Thus, Kalman filter is implemented to predict the next position and   velocity in Python
 
 
